@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Legends Hub | Sports Legends</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-body-tertiary">
+
+  <!-- Navbar -->
+  <nav class="navbar md:navbar-expand bg-body border-bottom py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4 text-primary" href="index.html">Legends Hub</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#mainNav" aria-controls="mainNav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="drawer drawer-end" tabindex="-1" id="mainNav">
+        <div class="drawer-header border-bottom">
+          <h5 class="drawer-title fw-bold">Legends Hub</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+        </div>
+        <div class="drawer-body">
+          <ul class="navbar-nav ms-auto gap-2">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="anime.html">Anime</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="games.html">Games</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active fw-semibold" aria-current="page" href="sports.html">Sports</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="py-4 bg-body border-bottom">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-2">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Sports Legends</li>
+        </ol>
+      </nav>
+      <h1 class="fw-bold mb-1">Sports Legends</h1>
+      <p class="text-body-secondary mb-0">World-famous athletes who changed their sports forever.</p>
+    </div>
+  </header>
+
+  <!-- Character Cards Grid -->
+  <main class="py-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Athlete 1: Cristiano Ronaldo -->
+        <div class="col-12 sm:col-6 lg:col-4">
+          <div class="card h-100 shadow-sm border">
+            <img
+              src="https://placehold.co/600x400/b91c1c/ffffff?text=Cristiano+Ronaldo"
+              class="card-img-top"
+              alt="Cristiano Ronaldo"
+            >
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge text-bg-danger">Football</span>
+                <span class="text-body-secondary small">Portugal</span>
+              </div>
+              <h5 class="card-title fw-bold">Cristiano Ronaldo</h5>
+              <p class="card-text text-body-secondary">
+                Known as CR7, Ronaldo is famous for his explosive speed, incredible headers, record-breaking goals, and fierce work ethic.
+              </p>
+              <div class="mt-auto">
+                <div class="d-flex justify-content-between small fw-semibold mb-1">
+                  <span>Impact Rating</span>
+                  <span>97%</span>
+                </div>
+                <div class="progress mb-3" role="progressbar" aria-label="Ronaldo Impact" aria-valuenow="97" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar bg-danger" style="width: 97%"></div>
+                </div>
+                <ul class="list-group list-group-flush border-top small">
+                  <li class="list-group-item px-0"><strong>Jersey:</strong> #7</li>
+                  <li class="list-group-item px-0"><strong>Signature:</strong> Siuuu Celebration</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Athlete 2: Lionel Messi -->
+        <div class="col-12 sm:col-6 lg:col-4">
+          <div class="card h-100 shadow-sm border">
+            <img
+              src="https://placehold.co/600x400/0284c7/ffffff?text=Lionel+Messi"
+              class="card-img-top"
+              alt="Lionel Messi"
+            >
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge text-bg-info text-dark">Football</span>
+                <span class="text-body-secondary small">Argentina</span>
+              </div>
+              <h5 class="card-title fw-bold">Lionel Messi</h5>
+              <p class="card-text text-body-secondary">
+                A World Cup champion celebrated for jaw-dropping dribbling, pinpoint passes, and making the toughest plays look effortless.
+              </p>
+              <div class="mt-auto">
+                <div class="d-flex justify-content-between small fw-semibold mb-1">
+                  <span>Impact Rating</span>
+                  <span>98%</span>
+                </div>
+                <div class="progress mb-3" role="progressbar" aria-label="Messi Impact" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar bg-info" style="width: 98%"></div>
+                </div>
+                <ul class="list-group list-group-flush border-top small">
+                  <li class="list-group-item px-0"><strong>Jersey:</strong> #10</li>
+                  <li class="list-group-item px-0"><strong>Highlight:</strong> World Cup 2022 Winner</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Athlete 3: Michael Jordan -->
+        <div class="col-12 sm:col-6 lg:col-4">
+          <div class="card h-100 shadow-sm border">
+            <img
+              src="https://placehold.co/600x400/334155/ffffff?text=Michael+Jordan"
+              class="card-img-top"
+              alt="Michael Jordan"
+            >
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge text-bg-secondary">Basketball</span>
+                <span class="text-body-secondary small">USA</span>
+              </div>
+              <h5 class="card-title fw-bold">Michael Jordan</h5>
+              <p class="card-text text-body-secondary">
+                Nicknamed "Air Jordan," he soared above defenders for legendary dunks and won 6 NBA championships with the Chicago Bulls.
+              </p>
+              <div class="mt-auto">
+                <div class="d-flex justify-content-between small fw-semibold mb-1">
+                  <span>Impact Rating</span>
+                  <span>96%</span>
+                </div>
+                <div class="progress mb-3" role="progressbar" aria-label="Jordan Impact" aria-valuenow="96" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar bg-secondary" style="width: 96%"></div>
+                </div>
+                <ul class="list-group list-group-flush border-top small">
+                  <li class="list-group-item px-0"><strong>Jersey:</strong> #23</li>
+                  <li class="list-group-item px-0"><strong>Highlight:</strong> 6× NBA Champion</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Navigation Buttons -->
+      <div class="d-flex justify-content-between mt-5">
+        <a href="games.html" class="btn-outline theme-primary">← Back to Games</a>
+        <a href="index.html" class="btn theme-primary">Back to Home</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-body border-top py-4 mt-4">
+    <div class="container text-center text-body-secondary">
+      <p class="mb-0">Built with Bootstrap 6 Alpha • Legends Hub Class Project</p>
+    </div>
+  </footer>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
